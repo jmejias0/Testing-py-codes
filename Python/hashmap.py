@@ -38,3 +38,15 @@ if 'Caracas' in cities_of_countries['Venezuela']:
     print("Caracas existe")
 else:
     print("Caracas no existe")
+
+# Delete value (Maracaibo) from key (Venezuela)
+cities_of_countries['Venezuela'].remove('Maracaibo')    
+print(cities_of_countries['Venezuela'])
+
+# Delete key (Peru)
+del cities_of_countries['Peru']
+print(cities_of_countries)
+
+# Only print countries names in the hashmap, key is not a reserved word
+for key in cities_of_countries:
+    print(key)
