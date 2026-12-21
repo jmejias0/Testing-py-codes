@@ -60,3 +60,22 @@ for key in cities_of_countries:
     print(key)
     for city in cities_of_countries[key]:
         print(" ", city)
+
+# Print each country with it number of cities
+for country, city in cities_of_countries.items():
+    print(f"{country}: {len(city)}")
+
+# Count total cities
+total = 0
+for cities in cities_of_countries.values():
+    total += len(cities)
+print(f"Total cities: {total}")
+
+# Find and print the country wirh most cities
+max_cities = 0
+max_country = "" 
+for country, cities in cities_of_countries.items():
+    if len(cities) > max_cities:
+        max_cities = len(cities)
+        max_country = country
+print(max_country, max_cities)
