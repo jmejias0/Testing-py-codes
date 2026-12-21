@@ -50,3 +50,13 @@ print(cities_of_countries)
 # Only print countries names in the hashmap, key is not a reserved word
 for key in cities_of_countries:
     print(key)
+
+# Print countries and their cities
+for key in cities_of_countries:
+    print(key,cities_of_countries[key])
+
+# Print a list, each country with its cities
+for key in cities_of_countries:
+    print(key)
+    for city in cities_of_countries[key]:
+        print(" ", city)
