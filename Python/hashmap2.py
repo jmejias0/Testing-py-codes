@@ -47,12 +47,10 @@ fruits = ["apple", "banana", "avocado", "blueberry", "cherry"]
 fruit_map = {}
 for fruit in fruits:
     first_letter = fruit[0]
-    print(first_letter)
     if first_letter in fruit_map:
-        print("Already exists")
+        fruit_map[first_letter].append(fruit)
     else:
         fruit_map[first_letter] = [fruit]
-        print("Does not exists")
-        
 
+print(list(fruit_map.values()))
 
