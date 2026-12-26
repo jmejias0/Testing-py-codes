@@ -39,3 +39,20 @@ if word100_sorted == word200_sorted:
     print("The words are anagrams.")
 else:
     print("The words are not anagrams.")
+print("\n")
+
+# This is not part of the anagram but cheking how to group elements of a list
+fruits = ["apple", "banana", "avocado", "blueberry", "cherry"]
+# Sort the list by the first letter of each fruit using a hash map
+fruit_map = {}
+for fruit in fruits:
+    first_letter = fruit[0]
+    print(first_letter)
+    if first_letter in fruit_map:
+        print("Already exists")
+    else:
+        fruit_map[first_letter] = fruit
+        print("Does not exists")
+        
+
+
