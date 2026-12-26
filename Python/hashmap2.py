@@ -66,3 +66,18 @@ for word in words:
     else:
         word_map[length] = [word]
 print(list(word_map.values()))
+print("\n")
+
+# Practice
+
+strs = ["act","pots","tops","cat","stop","hat"]
+anagram = {}
+
+for word_str in strs:
+    new_word = "".join(sorted(word_str))
+    if new_word in anagram:
+        anagram[new_word].append(word_str)
+    else:
+        anagram[new_word] = [word_str]
+
+print(list(anagram.values()))
