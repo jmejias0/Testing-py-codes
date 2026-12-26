@@ -1,0 +1,41 @@
+word = "python"
+sorted_word = sorted(word)
+print(word)
+print(sorted_word)
+print(type(word))
+print(type(sorted_word))
+print("\n")
+
+Country_list = ["Argentina", "Brazil", "Chile"]
+countries_together = "-".join(Country_list)
+print(Country_list)
+print(countries_together)
+print(type(Country_list))
+print(type(countries_together))
+print("\n")
+
+word2 = "programming"
+sorted_word2 = sorted(word2)
+print(word2)
+print(type(word2))
+print(sorted_word2)
+print("".join(sorted_word2))
+print(type(sorted_word2))
+print("\n")
+
+new_word = "listen"
+sorted_new_word = "".join(sorted(new_word))
+print(sorted_new_word)
+print(type(new_word))
+print("\n")
+
+word100 = "listen"
+word200 = "silent"
+
+word100_sorted = "".join(sorted(word100))
+word200_sorted = "".join(sorted(word200))
+
+if word100_sorted == word200_sorted:
+    print("The words are anagrams.")
+else:
+    print("The words are not anagrams.")
