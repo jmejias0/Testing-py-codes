@@ -79,3 +79,18 @@ for country, cities in cities_of_countries.items():
         max_cities = len(cities)
         max_country = country
 print(max_country, max_cities)
+
+
+# Practice: print number with counts
+nums = [1,1,1,1,2,3]
+repeated_nums = {}
+for n in nums:
+    if n in repeated_nums:
+        repeated_nums[n] += 1
+    else:
+        repeated_nums[n] = 1
+print(repeated_nums)
+
+for key, value in repeated_nums.items():
+    if value > 1:
+        print(key)
