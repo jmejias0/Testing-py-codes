@@ -51,7 +51,7 @@ for fruit in fruits:
     if first_letter in fruit_map:
         print("Already exists")
     else:
-        fruit_map[first_letter] = fruit
+        fruit_map[first_letter] = [fruit]
         print("Does not exists")
         
 
