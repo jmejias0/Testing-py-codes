@@ -53,4 +53,16 @@ for fruit in fruits:
         fruit_map[first_letter] = [fruit]
 
 print(list(fruit_map.values()))
+print("\n")
 
+# Group words by their lenght
+words = ["cat", "dog", "apple", "hi", "banana", "car", "ok"]
+word_map = {}
+
+for word in words:
+    length = len(word)
+    if length in word_map:
+        word_map[length].append(word)
+    else:
+        word_map[length] = [word]
+print(list(word_map.values()))
