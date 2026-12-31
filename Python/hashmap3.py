@@ -33,6 +33,16 @@ print(list(students.values()))
 # Print list of key-value pairs
 print(list(students.items()))
 
+# Exercise 6 - Tuples
+print("\n")
+gym = ("Maria", 100)
+print(gym[0])
+print(gym[1])
+print("\n")
+
+gym_2 = [("Jose", 95), ("Daniel", 85), ("Maria", 100)]
+for name, number in gym_2:
+    print(number)
 
 
 
