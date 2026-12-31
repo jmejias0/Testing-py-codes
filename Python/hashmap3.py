@@ -40,9 +40,23 @@ print(gym[0])
 print(gym[1])
 print("\n")
 
+# Exercise 7
 gym_2 = [("Jose", 95), ("Daniel", 85), ("Maria", 100)]
 for name, number in gym_2:
     print(number)
+
+# Exercise 8
+print("\n")
+gym_3 = { "Jose": 95, "Daniel": 85, "Maria": 100, "Carlos": 90 }
+new_list = []
+for name in gym_3:
+    if gym_3[name] >= 90:
+        new_list.append(name)
+print(new_list)\
+print("\n")
+
+
+        
 
 
 
