@@ -60,7 +60,16 @@ products = { "Laptop": 900, "Mouse": 25, "Keyboard": 75, "Monitor": 300 }
 print(list(products.items()))
 sorted_products = sorted(products.items(), key = lambda products:products[1], reverse = True)
 print(sorted_products)
+print("\n")
 
+# Exercise 10
+products_stored = { "Laptop": 900, "Mouse": 25, "Keyboard": 75, "Monitor": 300}
+new_sort = []
+k = 2
+sorted_products_stored = sorted(products_stored.items(), key = lambda products_stored:products_stored[1], reverse = True)
+for product_name in sorted_products_stored[0:k]:
+        new_sort.append(product_name[0])
+print(new_sort)
 
 
 
