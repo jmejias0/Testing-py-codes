@@ -52,8 +52,17 @@ new_list = []
 for name in gym_3:
     if gym_3[name] >= 90:
         new_list.append(name)
-print(new_list)\
+print(new_list)
 print("\n")
+
+# Exercise 9
+products = { "Laptop": 900, "Mouse": 25, "Keyboard": 75, "Monitor": 300 }
+print(list(products.items()))
+sorted_products = sorted(products.items(), key = lambda products:products[1], reverse = True)
+print(sorted_products)
+
+
+
 
 
         
