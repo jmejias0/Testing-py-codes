@@ -1,10 +1,39 @@
 #   list of random numbers
 numbers = [8, 3, 10, 2, 6]
 
+# Exercise 1
 # sort the numbers in ascending order
 print("Print list in ascending order")
 print(sorted(numbers))
 print("\n")
 
-print("Print lsit in descensding order")
+# Exercise 2
+print("Print list in descensding order")
 print(sorted(numbers, reverse = True))
+
+# Exercise 3
+print(numbers[0:3])
+
+# Exercise 4
+numbers_list = [12, 3, 8, 20, 5, 17]
+k = 3
+sorted_list = sorted(numbers_list, reverse = True)
+print(sorted_list[0:k])
+print("\n")
+
+# Exercise 5
+students = { "Jose": 95, "Daniel": 85, "Maria": 100, "Carlos": 90}
+
+# Print list of keys
+print(list(students.keys()))
+
+# Print list of values
+print(list(students.values()))
+
+# Print list of key-value pairs
+print(list(students.items()))
+
+
+
+
+
